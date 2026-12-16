@@ -7,6 +7,7 @@ import {
   useRef,
   useState,           
 } from "react";
+import type { FormEvent } from "react";
 import { useUnsavedChangesGroup } from "@/navigation/useUnsavedChangesGroup";
 import { Paperclip, Send, X } from "@/components/icons/HtmlIcons";
 import { useSpaNav } from "@/components/app/SpaNav";
