@@ -3,7 +3,7 @@ FROM node:20-alpine
 WORKDIR /usr/src/app
 
 COPY package.json package-lock.json ./
-RUN npm ci --omit=dev && chown -R node:node /usr/src/app
+RUN npm install --omit=dev && chown -R node:node /usr/src/app
 
 COPY --chown=node:node src ./src
 
