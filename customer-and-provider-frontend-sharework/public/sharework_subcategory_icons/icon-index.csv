@@ -1,0 +1,107 @@
+category_folder,subcategory,filename,format
+01-website,Frontend,frontend.svg,SVG
+01-website,Backend,backend.svg,SVG
+01-website,Full Stack,full-stack.svg,SVG
+01-website,React,react.svg,SVG
+01-website,Next.js,next-js.svg,SVG
+01-website,Node.js,node-js.svg,SVG
+01-website,MongoDB,mongodb.svg,SVG
+01-website,WordPress,wordpress.svg,SVG
+01-website,Shopify,shopify.svg,SVG
+01-website,E-commerce,e-commerce.svg,SVG
+01-website,Landing Page,landing-page.svg,SVG
+01-website,CMS,cms.svg,SVG
+01-website,Whole,whole.svg,SVG
+02-app,Android,android.svg,SVG
+02-app,iOS,ios.svg,SVG
+02-app,Flutter,flutter.svg,SVG
+02-app,React Native,react-native.svg,SVG
+02-app,Kotlin,kotlin.svg,SVG
+02-app,Swift,swift.svg,SVG
+02-app,Firebase,firebase.svg,SVG
+02-app,Backend & APIs,backend-apis.svg,SVG
+02-app,Whole,whole.svg,SVG
+03-ui-ux-design,Figma,figma.svg,SVG
+03-ui-ux-design,Wireframes,wireframes.svg,SVG
+03-ui-ux-design,Prototyping,prototyping.svg,SVG
+03-ui-ux-design,Design System,design-system.svg,SVG
+03-ui-ux-design,Web UI,web-ui.svg,SVG
+03-ui-ux-design,Mobile UI,mobile-ui.svg,SVG
+03-ui-ux-design,Branding,branding.svg,SVG
+03-ui-ux-design,User Research,user-research.svg,SVG
+03-ui-ux-design,Whole,whole.svg,SVG
+04-ai-ml,LLM,llm.svg,SVG
+04-ai-ml,RAG,rag.svg,SVG
+04-ai-ml,Chatbots,chatbots.svg,SVG
+04-ai-ml,AI Agents,ai-agents.svg,SVG
+04-ai-ml,NLP,nlp.svg,SVG
+04-ai-ml,Computer Vision,computer-vision.svg,SVG
+04-ai-ml,Machine Learning,machine-learning.svg,SVG
+04-ai-ml,Data Science,data-science.svg,SVG
+04-ai-ml,Automation,automation.svg,SVG
+04-ai-ml,MLOps,mlops.svg,SVG
+04-ai-ml,Whole,whole.svg,SVG
+05-tech-enhancement,Bug Fixes,bug-fixes.svg,SVG
+05-tech-enhancement,Performance,performance.svg,SVG
+05-tech-enhancement,API Integration,api-integration.svg,SVG
+05-tech-enhancement,Code Review,code-review.svg,SVG
+05-tech-enhancement,Refactoring,refactoring.svg,SVG
+05-tech-enhancement,Security Fixes,security-fixes.svg,SVG
+05-tech-enhancement,Upgrades & Migration,upgrades-migration.svg,SVG
+05-tech-enhancement,Testing,testing.svg,SVG
+05-tech-enhancement,Whole,whole.svg,SVG
+06-seo-analytics,Technical SEO,technical-seo.svg,SVG
+06-seo-analytics,On-Page SEO,on-page-seo.svg,SVG
+06-seo-analytics,Keyword Research,keyword-research.svg,SVG
+06-seo-analytics,Content Strategy,content-strategy.svg,SVG
+06-seo-analytics,GA4,ga4.svg,SVG
+06-seo-analytics,Tag Manager,tag-manager.svg,SVG
+06-seo-analytics,Link Building,link-building.svg,SVG
+06-seo-analytics,Reporting,reporting.svg,SVG
+06-seo-analytics,Whole,whole.svg,SVG
+07-social-media-management,Instagram,instagram.svg,SVG
+07-social-media-management,LinkedIn,linkedin.svg,SVG
+07-social-media-management,Facebook,facebook.svg,SVG
+07-social-media-management,Twitter / X,twitter-x.svg,SVG
+07-social-media-management,YouTube,youtube.svg,SVG
+07-social-media-management,Content Calendar,content-calendar.svg,SVG
+07-social-media-management,Paid Campaigns,paid-campaigns.svg,SVG
+07-social-media-management,Community Management,community-management.svg,SVG
+07-social-media-management,Whole,whole.svg,SVG
+08-managed-tech-operations,CI/CD,ci-cd.svg,SVG
+08-managed-tech-operations,Deployments,deployments.svg,SVG
+08-managed-tech-operations,Monitoring & Alerts,monitoring-alerts.svg,SVG
+08-managed-tech-operations,AWS,aws.svg,SVG
+08-managed-tech-operations,Docker & Kubernetes,docker-kubernetes.svg,SVG
+08-managed-tech-operations,Cloud Cost Optimization,cloud-cost-optimization.svg,SVG
+08-managed-tech-operations,Backups,backups.svg,SVG
+08-managed-tech-operations,Security Patching,security-patching.svg,SVG
+08-managed-tech-operations,Whole,whole.svg,SVG
+09-entire-it-management,IT Support,it-support.svg,SVG
+09-entire-it-management,Infrastructure,infrastructure.svg,SVG
+09-entire-it-management,Networking,networking.svg,SVG
+09-entire-it-management,Cloud,cloud.svg,SVG
+09-entire-it-management,Cybersecurity,cybersecurity.svg,SVG
+09-entire-it-management,Helpdesk,helpdesk.svg,SVG
+09-entire-it-management,Device Management,device-management.svg,SVG
+09-entire-it-management,Maintenance,maintenance.svg,SVG
+09-entire-it-management,Whole,whole.svg,SVG
+10-cto-tech-cofounder,Tech Strategy,tech-strategy.svg,SVG
+10-cto-tech-cofounder,Architecture,architecture.svg,SVG
+10-cto-tech-cofounder,Hiring Guidance,hiring-guidance.svg,SVG
+10-cto-tech-cofounder,Roadmap,roadmap.svg,SVG
+10-cto-tech-cofounder,Investor Tech Support,investor-tech-support.svg,SVG
+10-cto-tech-cofounder,Code Review,code-review.svg,SVG
+10-cto-tech-cofounder,Team Leadership,team-leadership.svg,SVG
+10-cto-tech-cofounder,Cloud Architecture,cloud-architecture.svg,SVG
+10-cto-tech-cofounder,Whole,whole.svg,SVG
+11-hire-tech-talent,Full Stack,full-stack.svg,SVG
+11-hire-tech-talent,Frontend,frontend.svg,SVG
+11-hire-tech-talent,Backend,backend.svg,SVG
+11-hire-tech-talent,Flutter,flutter.svg,SVG
+11-hire-tech-talent,Next.js,next-js.svg,SVG
+11-hire-tech-talent,React,react.svg,SVG
+11-hire-tech-talent,Java,java.svg,SVG
+11-hire-tech-talent,MongoDB,mongodb.svg,SVG
+11-hire-tech-talent,Node.js,node-js.svg,SVG
+11-hire-tech-talent,Whole,whole.svg,SVG

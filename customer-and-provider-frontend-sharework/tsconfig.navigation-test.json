@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "outDir": ".tmp-nav-tests",
+    "rootDir": "src/navigation",
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": [
+    "src/navigation/unsavedChangesRegistry.ts",
+    "src/navigation/navigationGuard.ts",
+    "src/navigation/historyGuard.ts",
+    "src/navigation/beforeUnloadGuard.ts",
+    "src/navigation/unsavedChanges.test.ts"
+  ]
+}

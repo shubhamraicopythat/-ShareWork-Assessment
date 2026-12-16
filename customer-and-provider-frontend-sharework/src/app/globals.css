@@ -1,0 +1,693 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fafafa;
+  --foreground: #0a0a0a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Brand */
+  --color-ink: #0a0a0a;
+  --color-muted: #52525b;
+  --color-line: #e4e4e7;
+
+  /* Customer accent — blue */
+  --color-accent-blue: #2563eb;
+  --color-accent-blue-dark: #1e40af;
+  --color-accent-blue-soft: #eff6ff;
+
+  /* Provider accent — green */
+  --color-accent-green: #16a34a;
+  --color-accent-green-dark: #166534;
+  --color-accent-green-soft: #f0fdf4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Macan, "Work Sans", Inter, var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 7px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  cursor: grab;
+  background: rgba(128, 128, 128, 0.712);
+  border-radius: 999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:active {
+  cursor: grabbing;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: gray;
+}
+
+/* Keep anchored sections clear of the sticky header */
+section[id],
+div[id] {
+  scroll-margin-top: 5rem;
+}
+
+::selection {
+  background: rgba(10, 10, 10, 0.12);
+}
+
+@keyframes notification-pop-left {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0);
+  }
+
+  12% {
+    opacity: 1;
+    transform: translate(-8px, -8px) scale(1.05);
+  }
+
+  20%,
+  78% {
+    opacity: 1;
+    transform: translate(-10px, 0) scale(1);
+  }
+
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate(-18px, 8px) scale(0.85);
+  }
+}
+
+@keyframes notification-pop-right {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0);
+  }
+
+  12% {
+    opacity: 1;
+    transform: translate(8px, -8px) scale(1.05);
+  }
+
+  20%,
+  78% {
+    opacity: 1;
+    transform: translate(10px, 0) scale(1);
+  }
+
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate(18px, 8px) scale(0.85);
+  }
+}
+
+@keyframes notification-pop-up {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 20px) scale(0);
+  }
+
+  12% {
+    opacity: 1;
+    transform: translate(-50%, -5px) scale(1.05);
+  }
+
+  20%,
+  78% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -10px) scale(0.85);
+  }
+}
+
+@keyframes notification-pop-down {
+  0% {
+    opacity: 0;
+    transform: translate(0, -20px) scale(0);
+  }
+
+  12% {
+    opacity: 1;
+    transform: translate(0, 5px) scale(1.05);
+  }
+
+  20%,
+  78% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate(0, 10px) scale(0.85);
+  }
+}
+
+@keyframes avatar-explode {
+  0% {
+    opacity: 0;
+    transform: translate(0, 20px) scale(0);
+  }
+
+  15% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1.1);
+  }
+
+  25%,
+  80% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+
+  92%,
+  100% {
+    opacity: 0;
+    transform: translate(0, 10px) scale(0.8);
+  }
+}
+
+@keyframes avatar-stagger {
+  0% {
+    opacity: 0;
+    transform: translateY(45px) scale(0.7);
+  }
+
+  8% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.2);
+  }
+
+  12%,
+  72% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  /* FAST EXIT */
+  80% {
+    opacity: 0;
+    transform: translateX(-100px) scale(0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(-100px) scale(0);
+  }
+}
+
+
+/* =========================================================
+   WORKFLOW RUNNER
+   ========================================================= */
+
+.workflow-runner {
+  animation: workflow-runner 9s linear infinite;
+
+  box-shadow:
+    0 0 6px rgba(20, 168, 0, 1),
+    0 0 14px rgba(20, 168, 0, 0.8),
+    0 0 28px rgba(20, 168, 0, 0.45);
+}
+
+
+@keyframes workflow-runner {
+  /* STEP 1 */
+  0% {
+    left: 0%;
+  }
+
+  11% {
+    left: 0%;
+  }
+
+  /* 1 → 2 */
+  20% {
+    left: 25%;
+  }
+
+  /* STEP 2 */
+  31% {
+    left: 25%;
+  }
+
+  /* 2 → 3 */
+  40% {
+    left: 50%;
+  }
+
+  /* STEP 3 */
+  51% {
+    left: 50%;
+  }
+
+  /* 3 → 4 */
+  60% {
+    left: 75%;
+  }
+
+  /* STEP 4 */
+  71% {
+    left: 75%;
+  }
+
+  /* 4 → 5 */
+  80% {
+    left: 100%;
+  }
+
+  /* STEP 5 */
+  91% {
+    left: 100%;
+  }
+
+  /* Restart */
+  100% {
+    left: 0%;
+  }
+}
+
+
+/* =========================================================
+   CIRCULAR PROGRESS
+   ========================================================= */
+
+.workflow-progress-circle {
+  animation-duration: 9s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+
+/* STEP 1 */
+
+.workflow-progress-1 .workflow-progress-circle {
+  animation-name: workflow-progress-1;
+}
+
+
+/* STEP 2 */
+
+.workflow-progress-2 .workflow-progress-circle {
+  animation-name: workflow-progress-2;
+}
+
+
+/* STEP 3 */
+
+.workflow-progress-3 .workflow-progress-circle {
+  animation-name: workflow-progress-3;
+}
+
+
+/* STEP 4 */
+
+.workflow-progress-4 .workflow-progress-circle {
+  animation-name: workflow-progress-4;
+}
+
+
+/* STEP 5 */
+
+.workflow-progress-5 .workflow-progress-circle {
+  animation-name: workflow-progress-5;
+}
+
+
+/* =========================================================
+   STEP 1
+   0% → 100% while runner is paused at step 1
+   ========================================================= */
+
+@keyframes workflow-progress-1 {
+  0% {
+    stroke-dashoffset: 157.08;
+  }
+
+  11% {
+    stroke-dashoffset: 0;
+  }
+
+  11.01%,
+  100% {
+    stroke-dashoffset: 157.08;
+  }
+}
+
+
+/* =========================================================
+   STEP 2
+   ========================================================= */
+
+@keyframes workflow-progress-2 {
+  0%,
+  20% {
+    stroke-dashoffset: 157.08;
+  }
+
+  31% {
+    stroke-dashoffset: 0;
+  }
+
+  31.01%,
+  100% {
+    stroke-dashoffset: 157.08;
+  }
+}
+
+
+/* =========================================================
+   STEP 3
+   ========================================================= */
+
+@keyframes workflow-progress-3 {
+  0%,
+  40% {
+    stroke-dashoffset: 157.08;
+  }
+
+  51% {
+    stroke-dashoffset: 0;
+  }
+
+  51.01%,
+  100% {
+    stroke-dashoffset: 157.08;
+  }
+}
+
+
+/* =========================================================
+   STEP 4
+   ========================================================= */
+
+@keyframes workflow-progress-4 {
+  0%,
+  60% {
+    stroke-dashoffset: 157.08;
+  }
+
+  71% {
+    stroke-dashoffset: 0;
+  }
+
+  71.01%,
+  100% {
+    stroke-dashoffset: 157.08;
+  }
+}
+
+
+/* =========================================================
+   STEP 5
+   ========================================================= */
+
+@keyframes workflow-progress-5 {
+  0%,
+  80% {
+    stroke-dashoffset: 157.08;
+  }
+
+  91% {
+    stroke-dashoffset: 0;
+  }
+
+  91.01%,
+  100% {
+    stroke-dashoffset: 157.08;
+  }
+}
+
+/* Infinite popular-search marquee */
+.popular-search-marquee {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 5%,
+    black 95%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 5%,
+    black 95%,
+    transparent
+  );
+}
+
+.popular-search-track {
+  width: max-content;
+  animation: popular-search-scroll 22s linear infinite;
+}
+
+.popular-search-marquee:hover .popular-search-track {
+  animation-play-state: paused;
+}
+
+/* Glossy shine sweeping across the landing hero gradient */
+.hero-gloss-sheen {
+  position: absolute;
+  inset: -20% -45%;
+  background: linear-gradient(
+    105deg,
+    transparent 38%,
+    rgba(255, 255, 255, 0.06) 43%,
+    rgba(255, 255, 255, 0.42) 49%,
+    rgba(255, 255, 255, 0.06) 55%,
+    transparent 60%
+  );
+  filter: blur(8px);
+  animation: hero-gloss-sweep 7s ease-in-out infinite;
+}
+
+@keyframes hero-gloss-sweep {
+  0% {
+    transform: translateX(-55%);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  60% {
+    transform: translateX(55%);
+    opacity: 1;
+  }
+
+  78%,
+  100% {
+    transform: translateX(55%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-gloss-sheen {
+    animation: none;
+    opacity: 0.5;
+    transform: translateX(0);
+  }
+}
+
+/* Two-row scrolling skill marquee inside provider cards */
+.skill-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 6%,
+    black 94%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 6%,
+    black 94%,
+    transparent
+  );
+}
+
+.skill-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 0.375rem;
+  animation: skill-marquee-pan 18s linear infinite alternate;
+  animation-play-state: paused;
+}
+
+.skill-marquee-track-reverse {
+  animation-direction: alternate-reverse;
+  animation-duration: 22s;
+}
+
+/* The rows only scroll while the card is hovered or focused. */
+.skill-marquee:hover .skill-marquee-track,
+.group:hover .skill-marquee-track,
+.group:focus-within .skill-marquee-track {
+  animation-play-state: running;
+}
+
+/* Touch screens have no hover, so the rows scroll on their own there. */
+@media (hover: none), (pointer: coarse) {
+  .skill-marquee-track {
+    animation-play-state: running;
+  }
+}
+
+/* Pans across the overflow only, so no skill needs to be duplicated to loop. */
+@keyframes skill-marquee-pan {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(var(--skill-shift, 0px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-marquee-track {
+    animation: none;
+  }
+}
+
+@keyframes popular-search-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popular-search-track {
+    animation: none;
+  }
+}
+
+
+.price-card-wave-fill {
+  transform: translateY(105%);
+  clip-path: polygon(
+    0% 8%,
+    15% 3%,
+    30% 7%,
+    45% 12%,
+    60% 7%,
+    75% 3%,
+    90% 7%,
+    100% 10%,
+    100% 100%,
+    0% 100%
+  );
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+  background-color: rgb(215 38 95 / 12%);
+}
+
+.price-card-wave:hover .price-card-wave-fill {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .price-card-wave-fill {
+    transition: none;
+  }
+}
+
+/* Auto-scrolling testimonials below the pricing cards */
+.testimonial-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 4%,
+    black 96%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 4%,
+    black 96%,
+    transparent
+  );
+}
+
+.testimonial-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1rem;
+  animation: testimonial-marquee-scroll 60s linear infinite;
+}
+
+.testimonial-marquee:hover .testimonial-marquee-track,
+.testimonial-marquee:focus-within .testimonial-marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes testimonial-marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-marquee {
+    overflow-x: auto;
+  }
+
+  .testimonial-marquee-track {
+    animation: none;
+  }
+}
+

@@ -1,0 +1,38 @@
+{
+  "name": "sharework",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:navigation": "tsc -p tsconfig.navigation-test.json && node --test .tmp-nav-tests/unsavedChanges.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "framer-motion": "^14.9.1",
+    "jsonwebtoken": "^9.0.3",
+    "libphonenumber-js": "^1.12.15",
+    "lucide-react": "^1.45.0",
+    "mongodb-memory-server": "^11.2.0",
+    "mongoose": "^9.10.0",
+    "next": "16.3.5",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
